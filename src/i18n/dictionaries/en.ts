@@ -26,7 +26,7 @@ export const en = {
 
   // ── How it works ───────────────────────────────────────────────────────
   "how.badge": "Powered by AI",
-  "how.title": "From a sentence to an investor-ready model in minutes",
+  "how.title": "From a sentence to an investor-ready model in 30 seconds",
   "how.subtitle":
     "The AI reads your description, infers industry-appropriate assumptions, and builds the entire model so you only review & tweak — never start from a blank spreadsheet.",
   "how.step1_title": "Describe your startup",
