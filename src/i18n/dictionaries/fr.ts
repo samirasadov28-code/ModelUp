@@ -57,7 +57,7 @@ export const fr: Dict = {
 
   "q0.intro_title": "Décrivez votre startup en quelques mots",
   "q0.intro_subtitle":
-    "Une ou deux phrases suffisent. Notre IA pré-remplira les 10 questions suivantes avec des valeurs raisonnables — modèle économique, type de client, tarifs, burn, CAC, taille de levée et plus — pour que vous n'ayez qu'à relire et ajuster.",
+    "Une ou deux phrases suffisent. Notre IA pré-remplira les questions suivantes avec des valeurs raisonnables — modèle économique, type de client, tarifs, burn, CAC, taille de levée et plus — pour que vous n'ayez qu'à relire et ajuster.",
   "q0.your_description": "Votre description",
   "q0.placeholder":
     "ex. Nous construisons une plateforme SaaS B2B qui aide les cabinets d'avocats à automatiser la revue de contrats avec l'IA. 200 $/siège/mois, ciblant les cabinets mid-market US. Levée seed en cours.",
