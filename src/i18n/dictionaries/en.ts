@@ -65,7 +65,7 @@ export const en = {
   // ── Questionnaire — intro (step 0) ─────────────────────────────────────
   "q0.intro_title": "Describe your startup in a few words",
   "q0.intro_subtitle":
-    "One or two sentences is plenty. Our AI will pre-fill the next 10 questions with sensible defaults — your business model, customer type, pricing, burn, CAC, raise size and more — so you only review & tweak instead of typing from scratch.",
+    "One or two sentences is plenty. Our AI will pre-fill the next questions with sensible defaults — your business model, customer type, pricing, burn, CAC, raise size and more — so you only review & tweak instead of typing from scratch.",
   "q0.your_description": "Your description",
   "q0.placeholder":
     "e.g. We're building a B2B SaaS platform that helps law firms automate contract review with AI. Charging $200/seat/month, targeting US mid-market firms. Raising a seed round.",
