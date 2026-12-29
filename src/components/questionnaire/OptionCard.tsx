@@ -14,6 +14,7 @@ export function OptionCard({ label, description, icon, selected, onClick }: Opti
   return (
     <button
       type="button"
+      aria-pressed={selected}
       onClick={onClick}
       className={cn(
         "w-full text-left rounded-xl border px-5 py-4 transition-all duration-150",
