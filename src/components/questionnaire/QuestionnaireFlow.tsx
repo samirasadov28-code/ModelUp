@@ -614,6 +614,7 @@ export function QuestionnaireFlow() {
                   <button
                     key={j}
                     type="button"
+                    aria-pressed={selected}
                     onClick={() => update("taxJurisdiction", j)}
                     className={cn(
                       "flex items-center justify-between gap-2 rounded-xl border px-3 py-2.5 text-left transition-all",
@@ -644,6 +645,7 @@ export function QuestionnaireFlow() {
               <div className="mt-4">
                 <button
                   type="button"
+                  aria-expanded={showProJurisdictions}
                   onClick={() => setShowProJurisdictions((v) => !v)}
                   className="text-xs font-semibold text-blue-700 hover:text-blue-800"
                 >
@@ -767,6 +769,7 @@ export function QuestionnaireFlow() {
                   <button
                     key={opt.value}
                     type="button"
+                    aria-pressed={selected}
                     onClick={() => update("revenueModel", opt.value as RevenueModel)}
                     className={cn(
                       "rounded-xl border px-3 py-3 text-left transition-all",
@@ -796,6 +799,7 @@ export function QuestionnaireFlow() {
                     <button
                       key={n}
                       type="button"
+                      aria-pressed={tierCount === n}
                       onClick={() => setTierCount(n)}
                       className={cn(
                         "flex-1 py-2 rounded-lg text-sm font-medium border transition-all",
@@ -973,6 +977,7 @@ export function QuestionnaireFlow() {
                 <button
                   key={ch.value}
                   type="button"
+                  aria-pressed={!!selected}
                   onClick={() => {
                     const curr = answers.acquisitionChannels ?? [];
                     update(
@@ -1087,6 +1092,7 @@ export function QuestionnaireFlow() {
                 <button
                   key={opt.value}
                   type="button"
+                  aria-pressed={answers.headcount === opt.value}
                   onClick={() => update("headcount", opt.value)}
                   className={cn(
                     "py-3 rounded-xl border text-sm font-medium transition-all",
@@ -1255,6 +1261,7 @@ export function QuestionnaireFlow() {
                       <button
                         key={opt.value}
                         type="button"
+                        aria-pressed={on}
                         onClick={() => toggle(opt.value)}
                         className={cn(
                           "py-2.5 rounded-xl border text-sm transition-all",
@@ -1314,6 +1321,7 @@ export function QuestionnaireFlow() {
                 <button
                   key={months}
                   type="button"
+                  aria-pressed={answers.targetRunway === months}
                   onClick={() => update("targetRunway", months as 12 | 18 | 24 | 36)}
                   className={cn(
                     "py-2.5 rounded-xl border text-sm font-medium transition-all",
@@ -1387,6 +1395,7 @@ export function QuestionnaireFlow() {
                     <button
                       key={p.pct}
                       type="button"
+                      aria-pressed={selected}
                       onClick={() => setRate(p.pct)}
                       className={cn(
                         "text-left rounded-xl border px-3 py-2.5 transition-all",
